@@ -1,4 +1,4 @@
--- Primero eliminar datos existentes si hay
+
 DELETE FROM productos;
 
 -- Luego insertar productos de repostería
